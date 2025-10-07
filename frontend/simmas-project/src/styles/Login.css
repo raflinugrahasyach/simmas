@@ -1,0 +1,194 @@
+/* Full screen container */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  background: url("/simmasnew.png") no-repeat center center;
+  background-size: cover;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Overlay transparan */
+.login-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.25);
+  z-index: 1;
+}
+
+/* Efek cahaya aurora */
+.login-container::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.15) 0%,
+    rgba(0, 191, 255, 0.15) 25%,
+    rgba(255, 105, 180, 0.15) 50%,
+    rgba(0, 191, 255, 0.15) 75%,
+    rgba(255, 255, 255, 0.15) 100%
+  );
+  background-size: 300% 300%;
+  animation: aurora 8s infinite linear;
+  z-index: 2;
+  pointer-events: none;
+}
+
+@keyframes aurora {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Login box */
+.login-box {
+  position: relative;
+  z-index: 3;
+  background: rgba(62, 161, 179, 0.88);
+  padding: 2rem;
+  border-radius: 12px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.6);
+  color: #fff;
+  backdrop-filter: blur(6px);
+}
+
+/* Animasi masuk dari atas */
+.animate-slide-down {
+  animation: slideDown 0.8s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* User logo */
+.icon-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.user-icon {
+  font-size: 60px;
+  color: #fff;
+}
+
+.subtitle {
+  color: #f0f0f0;
+  margin-bottom: 20px;
+}
+
+/* Input group */
+.input-group {
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+  color: #fdfdfd;
+  font-size: 14px;
+}
+
+/* Input dengan ikon */
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 10px;
+  color: #666;
+  font-size: 16px;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 10px 40px 10px 35px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+  background: #fff;
+  color: #333;
+}
+
+.input-wrapper input::placeholder {
+  color: #888;
+}
+
+.input-wrapper input:focus {
+  box-shadow: 0 0 0 2px #2f95c2;
+}
+
+/* Toggle password */
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  color: #666;
+  font-size: 18px;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 0.7rem;
+  background: #2499c4d6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.login-btn:hover {
+  background: #0d8097;
+}
+
+/* Signup & terms text */
+.signup-text,
+.terms-text {
+  font-size: 13px;
+  margin-top: 15px;
+  color: #f0f0f0;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.link {
+  color: #00aaff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.link:hover {
+  text-decoration: underline;
+}

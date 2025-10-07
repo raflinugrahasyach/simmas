@@ -1,0 +1,175 @@
+/* Layout */
+.layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100vw;
+  background: #f3f4f6; /* abu */
+  font-family: "Segoe UI", sans-serif;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+  border-right: 1px solid #e5e7eb;
+}
+
+.sidebar-header {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.sidebar-header h2 {
+  font-weight: bold;
+  margin: 0;
+}
+
+.menu {
+  flex: 1;
+}
+
+.menu-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.8rem;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  transition: 0.2s;
+  background: transparent; /* default putih transparan */
+}
+
+.menu-item.active {
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  color: #fff;
+}
+
+.menu-item p {
+  font-size: 12px;
+  margin: 0;
+  color: inherit;
+}
+
+.sidebar-footer {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: #f3f4f6;
+  border-radius: 8px;
+  padding: 0.8rem;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+
+.topbar {
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.user-info {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.content {
+  padding: 2rem;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  position: relative;
+}
+.card .value {
+  font-size: 28px;
+  font-weight: bold;
+}
+.card .icon-right {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 24px;
+  color: #9ca3af;
+}
+
+/* Panels */
+.panels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.panel {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+.panel-item {
+  background: #f3f4f6;
+  border-radius: 8px;
+  padding: 0.6rem;
+  margin-bottom: 0.6rem;
+}
+.status-box {
+  position: relative;
+}
+.status {
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.status.aktif {
+  background: #16a34a;
+  color: #fff;
+}
+.status.pending {
+  background: #9ca3af;
+  color: #111;
+}
+.status.ditolak {
+  background: #dc2626;
+  color: #fff;
+}
+.status.disetujui {
+  background: #16a34a;
+  color: #fff;
+}
+.issue {
+  font-style: italic;
+  color: #f97316;
+}
+.badge {
+  display: inline-block;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 8px;
+  padding: 2px 6px;
+  font-size: 12px;
+}
